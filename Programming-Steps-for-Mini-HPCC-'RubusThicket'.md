@@ -131,6 +131,7 @@ We can make some Alias commands to for our HeadNode to use, this is useful as we
                 alias PreCalc='bash ClusterControls/Jobs/PreCalculation.sh'
                 alias Time='bash /mnt/nfs/Utilities/ConvertFromSeconds.sh'
                 alias WhereAmI='bash /mnt/nfs/Utilities/WhereAmI.sh'
+                alias JCANCEL='bash /mnt/nfs/Utilities/ClearJobs.sh'
 		alias Node02='ssh Node02'
 		alias Node03='ssh Node03
 ```
