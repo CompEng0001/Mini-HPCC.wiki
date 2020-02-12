@@ -16,4 +16,4 @@ The Mini HPCC aptly named 'RubusThicket' is constructed from:
 The RubusThicket is primarily built and operated to crack WPA Passphrases, with the aim to see how parallel processing and job division can improve the time taken to find the correct passphrase from the supplied hash and SSID, in other words, a brute force attack.
  
 ## Author
-Richard Blair([CompEng0001](https://github.com/CompEng0001))
+Richard Blair ([CompEng0001](https://github.com/CompEng0001))
