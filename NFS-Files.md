@@ -50,7 +50,7 @@ Each link parent link will take you to the directory repository and the child li
 
   * [/mnt/nfs/Utilities/](https://github.com/CompEng0001/Mini-HPCC/tree/master/HPCC-Scripts/NFS/Utilities)
      * [/mnt/nfs/Utilities/ASCIIStartEnd.sh](https://github.com/CompEng0001/Mini-HPCC/tree/master/HPCC-Scripts/NFS/Utilities/ASCIIStartEnd.sh)
-     * [/mnt/nfs/Utilities/ClearJobs](https://github.com/CompEng0001/Mini-HPCC/tree/master/HPCC-Scripts/NFS/Utilities/ClearJobs)
+     * [/mnt/nfs/Utilities/ClearJobs](https://github.com/CompEng0001/Mini-HPCC/tree/master/HPCC-Scripts/NFS/Utilities/ClearJobs.sh)
      * [/mnt/nfs/Utilities/ConvertFromSeconds.sh](https://github.com/CompEng0001/Mini-HPCC/tree/master/HPCC-Scripts/NFS/Utilities/ConvertFromSeconds.sh)
      * [/mnt/nfs/Utilities/Cracker.config](https://github.com/CompEng0001/Mini-HPCC/tree/master/HPCC-Scripts/NFS/Utilities/Cracker.config)
      * [/mnt/nfs/Utilities/WhereAmI.sh](https://github.com/CompEng0001/Mini-HPCC/tree/master/HPCC-Scripts/NFS/Utilities/WhereAmI.sh)
