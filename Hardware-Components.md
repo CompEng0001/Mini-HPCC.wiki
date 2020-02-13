@@ -2,6 +2,12 @@
 
 Here is the list of all components needed to construct the Mini HPCC 'RubusThicket'
 
+## Contents 
+* [Raspberry-Pi-3B+](#raspberry-pi-3b+)
+* [Raspberry-Pi-POE-Hat](#raspberry-pi-poe-hat)
+* [DLink-DGS-1000-08P](#dlink-dgs-1000-08P)
+* [7Inch-Display-Screen](#7inch-display-screen)
+* [External-Fans](#external-fans)
 
 ## Raspberry-Pi-3B+ 
 <img align="right" width="500" height="350" src="https://github.com/CompEng0001/Mini-HPCC/blob/master/Media/ComponentImages/RPI3BPlus.jpeg"> 
@@ -60,3 +66,23 @@ This will be used to provide PoE for the 'RubusThicket'
 * Wide Viewing angle (in degree) : Left 75, Right 75, Up 75, Down 75
 * Screen Dimensions : 172.9 x 124.3 x 15 mm including buttons and connectors
 * Viewable screen size : 153.6 x 86.64 mm (active area)
+
+## External-Fans
+<img align="right" width="442" height="329" src="https://github.com/CompEng0001/Mini-HPCC/blob/master/Media/ComponentImages/fan.png">
+
+* Dimension: 40*40*10mm
+* Housing: Black PBT (UL94V-0)
+* Fan Blade: 7 Blades, Black PBT (UL94V-0)
+* Bearing System: Two Ball Bearings
+* Rated Voltage: 5V DC
+* Operating Voltage Range: 4.5-5.5V DC
+* Start-up Voltage: 3.5V DC
+* Rated Current: 0.08A (0.20A Max.)
+* Rated Power: 0.40W (1.0W Max.)
+* Rated Speed: 6000PRM
+* Air Flow: 7.32CFM
+* Air Pressure: 2.98mmH2O
+* *Noise Level: 26.26dB(A)
+* Conform to RoHS: Yes
+* Life Expectancy: 50000H at 25degree test
+* Net Weight: 18.7g
