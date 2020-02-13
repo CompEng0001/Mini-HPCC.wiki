@@ -5,4 +5,12 @@
 5. [NFS](https://github.com/CompEng0001/Mini-HPCC/wiki/NFS-Files)
 6. [ComputeNodes(Node02-03)](https://github.com/CompEng0001/Mini-HPCC/wiki/ComputerNodes-Files)
 7. [3DModels](https://github.com/CompEng0001/Mini-HPCC/wiki/3D-Models)
-8.
+8. [Important Scripts]()
+   *[Multicore.sh]()
+   *[PreCalculation.sh]()
+   *[TaskNotification.sh]()
+   *[CoreCracker.sh]() 
+   *[JobCores.sh]()
+10. [Resutls]()
+11. [Video Diaries]()
+12.  
