@@ -12,4 +12,4 @@ Each link parent link will take you to the directory repository and the child li
 
  * Node03
    * [ClusterControls](https://github.com/CompEng0001/Mini-HPCC/tree/master/HPCC-Scripts/NODE03)
-      * [ClusterControls/JobCores.sh](https://github.com/CompEng0001/Mini-HPCC/tree/master/HPCC-Scripts/NODE02//JobCores.sh)
+      * [ClusterControls/JobCores.sh](https://github.com/CompEng0001/Mini-HPCC/tree/master/HPCC-Scripts/NODE03//JobCores.sh)
