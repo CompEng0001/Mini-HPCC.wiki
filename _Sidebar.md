@@ -11,6 +11,5 @@
    * [TaskNotification.sh](https://github.com/CompEng0001/Mini-HPCC/wiki/TaskNotification)
    * [CoreCracker.sh](https://github.com/CompEng0001/Mini-HPCC/wiki/CoreCracker) 
    * [JobCores.sh](https://github.com/CompEng0001/Mini-HPCC/wiki/ComputeNode-JobCores)
-10. [Resutls]()
-11. [Video Diaries]()
-12.  
+10. [Results]()
+11. [Video Diaries](https://github.com/CompEng0001/Mini-HPCC/wiki/Video-Diaries)
