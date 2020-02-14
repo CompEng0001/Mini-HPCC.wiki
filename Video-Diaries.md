@@ -2,6 +2,12 @@
 
 Here are all the videos for the project, as I complete them I will upload them, so far 1/n done!
 
-|1. **Introduction to Project**| 
+|1. **Introduction to Project**| 2.**Hardware Review**|
+|------------------|------------------|
+|[![Introduction to Project](https://img.youtube.com/vi/AN34K-1BAnM/0.jpg)](https://www.youtube.com/embed/AN34K-1BAnM)|[![Harware](https://img.youtube.com/vi/BxiFnGVJRqE/0.jpg)](https://www.youtube.com/embed/BxiFnGVJRqE)|
+
+|3. **Bits of Entropy**|
 |------------------|
-|[![Ardunio Preference Video](https://img.youtube.com/vi/AN34K-1BAnM/0.jpg)](https://www.youtube.com/embed/AN34K-1BAnM)|
+|[![Bits of Entropy](https://img.youtube.com/vi/IMGv5YWqIQA/0.jpg)](https://www.youtube.com/embed/IMGv5YWqIQA)|
+
+
