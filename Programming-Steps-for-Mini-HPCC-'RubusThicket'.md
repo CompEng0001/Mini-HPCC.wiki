@@ -122,18 +122,23 @@ We need to setup a shared storage area on the network
 We can make some Alias commands to for our HeadNode to use, this is useful as we don't want to be writing out the full file path each time we want to run the scripts, append the below to the end of the file.
 ```bash
        sudo nano .bashrc
-		alias OnlineNodes='bash ClusterControls/OnlineNodes.sh'
-		alias SDCluster='bash ClusterControls/admin/ShutdownCluster.sh'
-		alias RBCluser='bash ClusterControls/admin/RebootCluster.sh'
-		alias CSSTATS='bash ClusterControls/admin/ClusterSystemStats.sh'
-		alias TNOTIFIER='bash ClusterControls/Jobs/TaskNotification.sh'
-		alias RunJob='bash ClusterControls/Jobs/MulitCore.sh'
-                alias PreCalc='bash ClusterControls/Jobs/PreCalculation.sh'
-                alias Time='bash /mnt/nfs/Utilities/ConvertFromSeconds.sh'
-                alias WhereAmI='bash /mnt/nfs/Utilities/WhereAmI.sh'
-                alias JCANCEL='bash /mnt/nfs/Utilities/ClearJobs.sh'
-		alias Node02='ssh Node02'
-		alias Node03='ssh Node03
+                alias Node02="ssh pi@Node02"
+		alias Node03="ssh pi@Node03"
+		alias OnlineNodes="bash ClusterControls/OnlineNodes.sh"
+		alias SDCluster="bash ClusterControls/admin/ShutdownCluster.sh"
+		alias RBCluser="bash ClusterControls/admin/RebootCluster.sh"
+		alias CSSTATS="bash ClusterControls/admin/ClusterSystemStats.sh"
+		alias TNOTIFIER="bash ClusterControls/Jobs/TaskNotification.sh"
+		alias RunJob="bash ClusterControls/Jobs/MulitCore.sh"
+                alias PreCalc="bash ClusterControls/Jobs/PreCalculation.sh"
+                alias Time="bash /mnt/nfs/Utilities/ConvertFromSeconds.sh"
+                alias WhereAmI="bash /mnt/nfs/Utilities/WhereAmI.sh"
+                alias JCANCEL="bash /mnt/nfs/Utilities/ClearJobs.sh"
+                alias ConfigEdit="nano /mnt/nfs/Release/Cracker.config"
+                alias ConfigCat="cat /mnt/nfs/Release/Cracker.config"
+
+
+		
 ```
 
 
