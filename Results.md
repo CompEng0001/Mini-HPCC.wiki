@@ -2,9 +2,32 @@
 
 Where there is a '£' this is an unknown character, as wpa_passphrase is designed to work for ASCII range 32-95 (inclusive)
 
+## Contents
+- [Job Division Alogrithm](#job-division-alogrithm)
+- [One Unknown Characters of 8 on 1400MHz processors](#one-unknown-characters-of-8-on-1400mhz-processors)
+- [Two Unknown Characters of 8 on 1400MHz processors](#two-unknown-characters-of-8-on-1400mhz-processors)
+- [Three Unknown Characters of 8 on 1400MHz processors](#three-unknown-characters-of-8-on-1400mhz-processors)
+
+
+## Job Division Algorithm
+
+|Node|Core||||Split|||||
+|----|----|----|----|----|----|----|----|----|----|				
+|	|	|1	|2	|3	|4	|5	|6	|7	|8|
+|1	|1	|32-126	|32-79	|32-63	|32-55	|32-50	|32-47	|32-45	|32-43|
+|	|2	|	|80-126	|64-94	|56-78	|51-67	|48-62	|46-58	|44-54|
+|	|3	|	|	|95-126	|79-102	|68-87	|63-78	|59-72	|55-66|
+|	|4	|	|	|	|103-126|88-106	|79-94	|63-86	|67-78|
+|2	|5	|	|	|	|	|107-126|95-111	|87-101	|79-91|
+|	|6	|	|	|	|	|	|112-126|102-114|92-102|
+|	|7	|	|	|	|	|	|	|115-126|103-112|
+|	|8	|	|	|	|	|	|	|       |113-126|
+
+
+
 Interesting results below... 
 
-## One Unknown Character of 8 on 1.4Ghz processors
+## One Unknown Character of 8 on 1400MHz processors
 **Password Supplied:** zWfrmVY**£** 
 
 **Password Found:** zWfrmVY**A**
@@ -20,24 +43,23 @@ Interesting results below...
 |2   |7	   |4	|0.3040	|3|
 |2   |8	   |3	|0.8620	|11|
 
-## Two Unknown Characters of 8 on 1.4Ghz processors
+## Two Unknown Characters of 8 on 1400MHz processors
 **Password Supplied:** WHcud6**££** 
 
 **Password Found:** WHcud6**AU**
 
-|Node|Split|Core|Time(s)|Iteration|
-|----|-----|----|--------|----------|
-|2   |1	   |1	|177.7140|3222|
-|2   |2	   |1	|191.3030|3222|
-|2   |3	   |2	|9.6240  |150|
-|2   |4	   |2	|67.7120 |918|
-|2   |5	   |2	|105.9040|1398|
-|2   |6	   |3	|16.8850 |246|
-|2   |7	   |4	|16.8850 |246|
-|2   |8	   |3	|75.5660 |1014|
+|Node|Split|Core|Time(s)|Time|Iteration|
+|----|-----|----|--------|----------|----------|
+|2   |1	   |1	|177.7140|2 Minute(s) 57 Second(s) 714 Millisecond(s) |3222|
+|2   |2	   |1	|191.3030|3 Minute(s) 11 Second(s) 303 Millisecond(s)|3222|
+|2   |3	   |2	|9.6240  |9 Second(s) 624 Millisecond(s)|150|
+|2   |4	   |2	|67.7120 |1 Minute(s) 7 Second(s) 712 Millisecond(s)|918|
+|2   |5	   |2	|105.9040|1 Minute(s) 45 Second(s) 903 Millisecond(s)|1398|
+|2   |6	   |3	|16.8850 |16 Second(s) 885 Millisecond(s)|246|
+|2   |7	   |4	|16.8850 |16 Second(s) 994 Millisecond(s)|246|
+|2   |8	   |3	|75.5660 |1 Minute(s) 15 Second(s) 566 Millisecond(s)|1014|
 
-
-## Three Unknown Characters of 8 on 1.4Ghz processors
+## Three Unknown Characters of 8 on 1400MHz processors
 **Password Supplied:** 4FL3p**£££** 
 
 **Password Found:** 4FL3p7Jr**7Jr**
