@@ -13,6 +13,17 @@ Where there is a '£' this is an unknown character, as wpa_passphrase is designe
 
 ## Job Division Algorithm
 
+Character (N) = 96
+
+Split(S) = 1:8
+
+Job Split = round(N/S)
+
+![\Large x=\frac{N\pm\s](https://latex.codecogs.com/gif.latex?J_{S}&space;=&space;\left&space;\lfloor&space;\frac{N}{S}\right&space;\rfloor)
+
+
+
+
 |Core||||Split|||||
 |----|----|----|----|----|----|----|----|----|				
 ||**1**	|**2**	|**3**	|**4**	|**5**	|**6**	|**7**	|**8**|
