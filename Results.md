@@ -1,3 +1,5 @@
+
+***
 # Introduction <img align="right" width="100" height="100" src="https://github.com/CompEng0001/Mini-HPCC/blob/master/Media/Logos/RubusThicket.bmp">        
 
 Where there is a '£' this is an unknown character, as wpa_passphrase is designed to work for ASCII range 32-95 (inclusive)
