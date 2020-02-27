@@ -75,7 +75,7 @@ Interesting results below...
 ## Three Unknown Characters of 8 on 1400MHz processors
 **Password Supplied:** 4FL3p**£££** 
 
-**Password Found:** 4FL3p7Jr**7Jr**
+**Password Found:** 4FL3p**7Jr**
 
 |Node|Split|Core|Time(s)|Time|Iteration|
 |----|-----|----|-------|------|----------|
