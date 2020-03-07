@@ -89,7 +89,7 @@ Interesting results below...
 |2   |8	   |3	|287.551  |4 Minute(s) 47 Second(s) 550 Millisecond(s)           |4115|
 
 
-## Three Unknown Characters of 8 on 6000MHz processors
+## Three Unknown Characters of 8 on 600MHz processors
 **Password Supplied:** 4FL3p**£££** 
 
 **Password Found:** 4FL3p**7Jr**
