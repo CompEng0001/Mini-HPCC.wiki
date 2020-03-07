@@ -9,7 +9,7 @@ Where there is a '£' this is an unknown character, as wpa_passphrase is designe
 - [One Unknown Characters of 8 on 1400MHz processors](#one-unknown-characters-of-8-on-1400mhz-processors)
 - [Two Unknown Characters of 8 on 1400MHz processors](#two-unknown-characters-of-8-on-1400mhz-processors)
 - [Three Unknown Characters of 8 on 1400MHz processors](#three-unknown-characters-of-8-on-1400mhz-processors)
-
+- [Three Unknown Characters of 8 on 600MHz processors](#three-unknown-characters-of-8-on-600mhz-processors)
 
 ## Job Division Algorithm
 
