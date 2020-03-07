@@ -12,5 +12,5 @@
    * [CoreCracker](https://github.com/CompEng0001/Mini-HPCC/wiki/CoreCracker) 
    * [JobCores](https://github.com/CompEng0001/Mini-HPCC/wiki/ComputeNode-JobCores)
 10. [Tabular Results](https://github.com/CompEng0001/Mini-HPCC/wiki/Results)
-12. [Graphical Results](https://github.com/CompEng0001/Mini-HPCC/wiki/GraphicalResults)
-11. [Video Diaries](https://github.com/CompEng0001/Mini-HPCC/wiki/Video-Diaries)
+11. [Graphical Results](https://github.com/CompEng0001/Mini-HPCC/wiki/GraphicalResults)
+12. [Video Diaries](https://github.com/CompEng0001/Mini-HPCC/wiki/Video-Diaries)
