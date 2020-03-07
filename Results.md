@@ -75,7 +75,7 @@ Interesting results below...
 ## Three Unknown Characters of 8 on 1400MHz processors
 **Password Supplied:** 4FL3p**£££** 
 
-**Password Found:** 4FL3p7Jr**7Jr**
+**Password Found:** 4FL3p**7Jr**
 
 |Node|Split|Core|Time(s)|Time|Iteration|
 |----|-----|----|-------|------|----------|
@@ -84,6 +84,6 @@ Interesting results below...
 |2   |3	   |2	|14113.045|3 Hour(s) 55 Minute(s) 13 Second(s) 45 Millisecond(s)|216083|
 |2   |4	   |1	|15087.680|4 Hour(s) 11 Minute(s) 27 Second(s) 680 Millisecond(s)|216083|
 |2   |5	   |2	|2862.533 |47 Minute(s) 42 Second(s) 533 Millisecond(s)          |40979|
-|2   |6	   |3	|4776.440 |1 Hour(s) 19 Minute(s) 36 Second(s) 440 Millisecond(s)|68627|
+|2   |6	   |2	|4776.440 |1 Hour(s) 19 Minute(s) 36 Second(s) 440 Millisecond(s)|68627|
 |2   |7	   |2	|6047.242 |1 Hour(s) 40 Minute(s) 47 Second(s) 242 Millisecond(s)|87059|
 |2   |8	   |3	|287.551  |4 Minute(s) 47 Second(s) 550 Millisecond(s)           |4115|
