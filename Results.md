@@ -87,3 +87,21 @@ Interesting results below...
 |2   |6	   |2	|4776.440 |1 Hour(s) 19 Minute(s) 36 Second(s) 440 Millisecond(s)|68627|
 |2   |7	   |2	|6047.242 |1 Hour(s) 40 Minute(s) 47 Second(s) 242 Millisecond(s)|87059|
 |2   |8	   |3	|287.551  |4 Minute(s) 47 Second(s) 550 Millisecond(s)           |4115|
+
+
+## Three Unknown Characters of 8 on 6000MHz processors
+**Password Supplied:** 4FL3p**£££** 
+
+**Password Found:** 4FL3p**7Jr**
+
+|Node|Split|Core|Time(s)|Time|Iteration|
+|----|-----|----|-------|------|----------|
+|2   |1	   |1	|||216083|
+|2   |2	   |1	|||216083|
+|2   |3	   |2	|||216083|
+|2   |4	   |1	|31323.084|8 Hour(s) 42 Minute(s) 3 Second(s) 84 Millisecond(s)|216083|
+|2   |5	   |2	|5842.193|1 Hour(s) 37 Minute(s) 22 Second(s) 193 Millisecond(s)|40979|
+|2   |6	   |2	|9809.431|2 Hour(s) 43 Minute(s) 29 Second(s) 431 Millisecond(s)|68627|
+|2   |7	   |2	|12443.619|3 Hour(s) 27 Minute(s) 23 Second(s) 619 Millisecond(s)|87059|
+|2   |8	   |3	|586.036|9 Minute(s) 46 Second(s) 36 Millisecond(s)          |4115|
+
