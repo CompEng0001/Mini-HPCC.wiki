@@ -97,7 +97,7 @@ Interesting results below...
 |Node|Split|Core|Time(s)|Time|Iteration|
 |----|-----|----|-------|------|----------|
 |2   |1	   |1	|||216083|
-|2   |2	   |1	|||216083|
+|2   |2	   |1	|27310.411|7 Hour(s) 35 Minute(s) 10 Second(s) 411 Millisecond(s)|216083|
 |2   |3	   |2	|29346.950|8 Hour(s) 9 Minute(s) 6 Second(s) 950 Millisecond(s)|216083|
 |2   |4	   |1	|31323.084|8 Hour(s) 42 Minute(s) 3 Second(s) 84 Millisecond(s)|216083|
 |2   |5	   |2	|5842.193|1 Hour(s) 37 Minute(s) 22 Second(s) 193 Millisecond(s)|40979|
