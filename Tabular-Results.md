@@ -98,7 +98,7 @@ Interesting results below...
 |----|-----|----|-------|------|----------|
 |2   |1	   |1	|||216083|
 |2   |2	   |1	|||216083|
-|2   |3	   |2	|||216083|
+|2   |3	   |2	|29346.950|8 Hour(s) 9 Minute(s) 6 Second(s) 950 Millisecond(s)|216083|
 |2   |4	   |1	|31323.084|8 Hour(s) 42 Minute(s) 3 Second(s) 84 Millisecond(s)|216083|
 |2   |5	   |2	|5842.193|1 Hour(s) 37 Minute(s) 22 Second(s) 193 Millisecond(s)|40979|
 |2   |6	   |2	|9809.431|2 Hour(s) 43 Minute(s) 29 Second(s) 431 Millisecond(s)|68627|
