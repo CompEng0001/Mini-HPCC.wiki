@@ -1,5 +1,7 @@
 # Introduction <img align="right" width="100" height="100" src="https://github.com/CompEng0001/Mini-HPCC/blob/master/Media/Logos/RubusThicket.bmp">     
 This page contains the steps taken to setup the HeadNode(Node01) and ComputeNodes(Node02 & Node03).
+## OS 
+You'll need to get an image of Raspberry Pi (without desktop), so download [Noobs](https://www.raspberrypi.org/downloads/noobs/) and during the installation process on the Pi connect to the internet (Wi-Fi or Ethernet) and you'll have access to a selection of alternative operating systems which are then downloaded from the internet and installed.
 
 ## Contents
 - [Node01](#Node01)
