@@ -56,6 +56,8 @@ Interesting results below...
 |2   |7	   |4	|0.3040	|3|
 |2   |8	   |3	|0.8620	|11|
 
+ <img width="1000" height="300" src="https://github.com/CompEng0001/Mini-HPCC/blob/master/Media/Results/OneUnknownCharactersof8on1400MHzprocessors.PNG">
+
 ## Two Unknown Characters of 8 on 1400MHz processors
 **Password Supplied:** WHcud6**££** 
 
@@ -71,6 +73,8 @@ Interesting results below...
 |2   |6	   |3	|16.8850 |16 Second(s) 885 Millisecond(s)|246|
 |2   |7	   |4	|16.8850 |16 Second(s) 994 Millisecond(s)|246|
 |2   |8	   |3	|75.5660 |1 Minute(s) 15 Second(s) 566 Millisecond(s)|1014|
+
+<img width="1000" height="300" src="https://github.com/CompEng0001/Mini-HPCC/blob/master/Media/Results/TwoUnknownCharactersof8on1400MHzprocessors.PNG">
 
 ## Three Unknown Characters of 8 on 1400MHz processors
 **Password Supplied:** 4FL3p**£££** 
@@ -88,6 +92,7 @@ Interesting results below...
 |2   |7	   |2	|6047.242 |1 Hour(s) 40 Minute(s) 47 Second(s) 242 Millisecond(s)|87059|
 |2   |8	   |3	|287.551  |4 Minute(s) 47 Second(s) 550 Millisecond(s)           |4115|
 
+<img width="1000" height="300" src="https://github.com/CompEng0001/Mini-HPCC/blob/master/Media/Results/ThreeUnknownCharactersof8on1400MHzprocessors.PNG">
 
 ## Three Unknown Characters of 8 on 600MHz processors
 **Password Supplied:** 4FL3p**£££** 
@@ -105,3 +110,4 @@ Interesting results below...
 |2   |7	   |2	|12443.619|3 Hour(s) 27 Minute(s) 23 Second(s) 619 Millisecond(s)|87059|
 |2   |8	   |3	|586.036|9 Minute(s) 46 Second(s) 36 Millisecond(s)          |4115|
 
+<img width="1000" height="300" src="https://github.com/CompEng0001/Mini-HPCC/blob/master/Media/Results/ThreeUnknownCharactersof8on600MHzprocessors.PNG">
