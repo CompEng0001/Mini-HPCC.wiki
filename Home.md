@@ -15,6 +15,8 @@ The Wiki contains all scripts used in the creation of the Mini-HPCC 'RubusThicke
 - [nmap](https://linux.die.net/man/1/nmap) is for detecting whether the ComputeNodes have acquired the correct IP address
 - [bc](https://linux.die.net/man/1/bc) will be used to convert nanoseconds to seconds and milliseconds ie 109000000 -> 1090.00
 
+Test the [time conversion](https://repl.it/@CompEng001/TimeConversion) script yourself. 
+
 Please use the contents navigation on the right top-to-bottom in order of precedence
  
 ## Author
