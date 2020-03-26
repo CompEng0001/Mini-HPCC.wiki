@@ -8,7 +8,7 @@ Here are all the videos for the project, as I complete them I will upload them, 
 
 |3. **Bits of Entropy**|4. **Construction**|
 |------------------|------------------|
-|[![Bits of Entropy](https://img.youtube.com/vi/IMGv5YWqIQA/0.jpg)](https://www.youtube.com/embed/IMGv5YWqIQA)| Uploading shortly |
+|[![Bits of Entropy](https://img.youtube.com/vi/IMGv5YWqIQA/0.jpg)](https://www.youtube.com/embed/IMGv5YWqIQA)| [![Construction](https://img.youtube.com/vi/Rj9WB0cEU_U/0.jpg)](https://www.youtube.com/embed/Rj9WB0cEU_U)|
 
 
 |5. **GitHub Wiki**|6. **Bash Script seen in Visual Code**|
