@@ -11,6 +11,6 @@ Here are all the videos for the project, as I complete them I will upload them, 
 |[![Bits of Entropy](https://img.youtube.com/vi/IMGv5YWqIQA/0.jpg)](https://www.youtube.com/embed/IMGv5YWqIQA)|[![Construction](https://img.youtube.com/vi/IMGv5YWqIQA/0.jpg)](https://www.youtube.com/embed/IMGv5YWqIQA)
 
 
-|3. **GitHub Wiki**|4. **Bash Script seen in Visual Code**|
+|5. **GitHub Wiki**|6. **Bash Script seen in Visual Code**|
 |------------------|------------------|
 |[![GitHub Wiki](https://img.youtube.com/vi/IaQhMr3o8Qs/0.jpg)](https://www.youtube.com/embed/IaQhMr3o8Qs)|[![Bash Script seen in Visual Code](https://img.youtube.com/vi/jqzV6ECcX4Q/0.jpg)](https://www.youtube.com/embed/jqzV6ECcX4Q)|
