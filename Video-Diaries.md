@@ -8,7 +8,7 @@ Here are all the videos for the project, as I complete them I will upload them, 
 
 |3. **Bits of Entropy**|4. **Construction**|
 |------------------|------------------|
-|[![Bits of Entropy](https://img.youtube.com/vi/IMGv5YWqIQA/0.jpg)](https://www.youtube.com/embed/IMGv5YWqIQA)|[![Construction](https://img.youtube.com/vi/IMGv5YWqIQA/0.jpg)](https://www.youtube.com/embed/IMGv5YWqIQA)
+|[![Bits of Entropy](https://img.youtube.com/vi/IMGv5YWqIQA/0.jpg)](https://www.youtube.com/embed/IMGv5YWqIQA)| Uploading shortly |
 
 
 |5. **GitHub Wiki**|6. **Bash Script seen in Visual Code**|
@@ -17,8 +17,8 @@ Here are all the videos for the project, as I complete them I will upload them, 
 
 |7. **Lets see it in action**|8. **Results**|
 |------------------|------------------|
-|[![Lets see it in action](https://img.youtube.com/vi/GBXR-UIZE4Q/0.jpg)](https://www.youtube.com/embed/GBXR-UIZE4Q)|[![Results](https://img.youtube.com/vi/GBXR-UIZE4Q/0.jpg)](https://www.youtube.com/embed/GBXR-UIZE4Q)|
+| # Uploading shortly|[![Results](https://img.youtube.com/vi/GBXR-UIZE4Q/0.jpg)](https://www.youtube.com/embed/GBXR-UIZE4Q)|
 
 |9. **Thermal Imaging**|10. **Overview**|
 |------------------|------------------|
-|[![Thermal Imaging ](https://img.youtube.com/vi/LGiCXYyHMmY/0.jpg)](https://www.youtube.com/embed/LGiCXYyHMmY)|[![Overview](https://img.youtube.com/vi/GBXR-UIZE4Q/0.jpg)](https://www.youtube.com/embed/GBXR-UIZE4Q)|
+|[![Thermal Imaging ](https://img.youtube.com/vi/LGiCXYyHMmY/0.jpg)](https://www.youtube.com/embed/LGiCXYyHMmY)| # Uploading shortly|
