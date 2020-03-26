@@ -17,7 +17,7 @@ Here are all the videos for the project, as I complete them I will upload them, 
 
 |7. **Lets see it in action**|8. **Results**|
 |------------------|------------------|
-| # Uploading shortly|[![Results](https://img.youtube.com/vi/GBXR-UIZE4Q/0.jpg)](https://www.youtube.com/embed/GBXR-UIZE4Q)|
+|[![Results](https://img.youtube.com/vi/xLua-I0G7-Q/0.jpg)](https://www.youtube.com/embed/xLua-I0G7-Q)|[![Results](https://img.youtube.com/vi/GBXR-UIZE4Q/0.jpg)](https://www.youtube.com/embed/GBXR-UIZE4Q)|
 
 |9. **Thermal Imaging**|10. **Overview**|
 |------------------|------------------|
