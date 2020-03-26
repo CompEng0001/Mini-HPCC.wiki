@@ -7,7 +7,7 @@ This page shows the thermal imaging of the Mini-HPCC.
  
 # With case and thermal cooling
 
-<img src="https://github.com/CompEng0001/Mini-HPCC/blob/master/Media/ThermalImaging/FLIRIdelFront.jpg"> <img width="50%" height="50%" src="https://github.com/CompEng0001/Mini-HPCC/blob/master/Media/ThermalImaging/IdleFront.jpg"> 
+<img src="https://github.com/CompEng0001/Mini-HPCC/blob/master/Media/ThermalImaging/FLIRIdelFront.jpg"> <img width="45%" height="45%" src="https://github.com/CompEng0001/Mini-HPCC/blob/master/Media/ThermalImaging/IdleFront.jpg"> 
 
 <img src="https://github.com/CompEng0001/Mini-HPCC/blob/master/Media/ThermalImaging/FLIRIdelLeft.jpg"> <img width="33%" height="33%" src="https://github.com/CompEng0001/Mini-HPCC/blob/master/Media/ThermalImaging/IdleLeft.jpg"> 
 
