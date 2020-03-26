@@ -14,3 +14,11 @@ Here are all the videos for the project, as I complete them I will upload them, 
 |5. **GitHub Wiki**|6. **Bash Script seen in Visual Code**|
 |------------------|------------------|
 |[![GitHub Wiki](https://img.youtube.com/vi/IaQhMr3o8Qs/0.jpg)](https://www.youtube.com/embed/IaQhMr3o8Qs)|[![Bash Script seen in Visual Code](https://img.youtube.com/vi/jqzV6ECcX4Q/0.jpg)](https://www.youtube.com/embed/jqzV6ECcX4Q)|
+
+|7. **Lets see it in action**|8. **Results**|
+|------------------|------------------|
+|[![Lets see it in action](https://img.youtube.com/vi/GBXR-UIZE4Q/0.jpg)](https://www.youtube.com/embed/GBXR-UIZE4Q)|[![Results](https://img.youtube.com/vi/GBXR-UIZE4Q/0.jpg)](https://www.youtube.com/embed/GBXR-UIZE4Q)|
+
+|9. **Thermal Imaging**|10. **Overview**|
+|------------------|------------------|
+|[![Thermal Imaging ](https://img.youtube.com/vi/LGiCXYyHMmY/0.jpg)](https://www.youtube.com/embed/LGiCXYyHMmY)|[![Overview](https://img.youtube.com/vi/GBXR-UIZE4Q/0.jpg)](https://www.youtube.com/embed/GBXR-UIZE4Q)|
