@@ -14,4 +14,5 @@
    * [JobCores](https://github.com/CompEng0001/Mini-HPCC/wiki/ComputeNode-JobCores)
 10. [Results](https://github.com/CompEng0001/Mini-HPCC/wiki/Tabular-Results)
 11. [Power and Temperature](https://github.com/CompEng0001/Mini-HPCC/wiki/Power-and-Temperature) 
-12. [Video Diaries](https://github.com/CompEng0001/Mini-HPCC/wiki/Video-Diaries)
+12. [Thermal Imaging](https://github.com/CompEng0001/Mini-HPCC/wiki/Thermal-Imaging)
+13. [Video Diaries](https://github.com/CompEng0001/Mini-HPCC/wiki/Video-Diaries)
