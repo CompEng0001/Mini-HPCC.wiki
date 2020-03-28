@@ -21,4 +21,5 @@ Here are all the videos for the project, as I complete them I will upload them, 
 
 |9. **Thermal Imaging**|10. **Overview**|
 |------------------|------------------|
-|[![Thermal Imaging ](https://img.youtube.com/vi/LGiCXYyHMmY/0.jpg)](https://www.youtube.com/embed/LGiCXYyHMmY)| # Uploading shortly|
+|[![Thermal Imaging ](https://img.youtube.com/vi/LGiCXYyHMmY/0.jpg)](https://www.youtube.com/embed/LGiCXYyHMmY)| [![Thermal Imaging ](https://img.youtube.com/vi/4soQMLCHRmg/0.jpg)](https://www.youtube.com/embed/4soQMLCHRmg)|
+
