@@ -1,6 +1,7 @@
 # Introduction <img align="right" width="100" height="100" src="https://github.com/CompEng0001/Mini-HPCC/blob/master/Media/Logos/RubusThicket.bmp"> 
 
-Here are all the videos for the project, as I complete them I will upload them, so far 1/n done!
+Here are all the videos for the project, and the picture link to my channel on youtube for them [![CompEng0001 Play list](https://github.com/CompEng0001/Mini-HPCC/blob/master/Media/youtube.png)](https://www.youtube.com/playlist?list=PLUgW0o6WO7RPSCFaHkxsHXaEE-iPUfpAt)
+
 
 |1. **Introduction to Project**| 2.**Hardware Review**|
 |------------------|------------------|
