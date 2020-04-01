@@ -14,7 +14,7 @@ Here are all the videos for the project, and the picture link to my channel on y
 
 |5. **GitHub Wiki**|6. **Bash Script seen in Visual Code**|
 |------------------|------------------|
-|[![GitHub Wiki](https://img.youtube.com/vi/IaQhMr3o8Qs/0.jpg)](https://www.youtube.com/embed/IaQhMr3o8Qs)|[![Bash Script seen in Visual Code](https://img.youtube.com/vi/jqzV6ECcX4Q/0.jpg)](https://www.youtube.com/embed/jqzV6ECcX4Q)|
+|[![GitHub Wiki](https://img.youtube.com/vi/IaQhMr3o8Qs/0.jpg)](https://www.youtube.com/embed/IaQhMr3o8Qs)|[![Bash Script seen in Visual Code](https://img.youtube.com/vi/IaID5WjRHew/0.jpg)](https://www.youtube.com/embed/IaID5WjRHew)|
 
 |7. **Lets see it in action**|8. **Results**|
 |------------------|------------------|
